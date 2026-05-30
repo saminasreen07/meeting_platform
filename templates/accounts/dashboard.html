@@ -1,0 +1,10 @@
+{% extends "accounts/base.html" %}
+{% block content %}
+<div class="card">
+    <h2>Dashboard</h2>
+    <p class="welcome">Hello, <strong>{{ user.username }}</strong></p>
+    <span class="badge">{{ user.role }}</span>
+    <p style="font-size:14px; color:#666;">More features coming soon — meeting rooms, video calls, and AI insights.</p>
+    <a href="{% url 'logout' %}" class="nav-link">Log out</a>
+</div>
+{% endblock %}
